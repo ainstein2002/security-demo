@@ -9,4 +9,4 @@ def read_file(filename):
     with open("/var/www/" + filename) as f:
         return f.read()
 run_command("ls")
-print(get_password())
+print("Password retrieved")
